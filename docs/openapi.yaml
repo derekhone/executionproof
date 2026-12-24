@@ -23,7 +23,7 @@ info:
     email: derek@ownerremnantfieldworks.com
     url: https://executionproof.io
   license:
-    name: MIT
+    name: RF terms for new material and MIT for previously covered material
     url: https://github.com/derekhone/executionproof/blob/main/LICENSE
 
 servers:

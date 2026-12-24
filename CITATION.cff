@@ -19,7 +19,7 @@ authors:
     email: derek@ownerremnantfieldworks.com
 version: 1.0.0-public
 date-released: 2026-08-06
-license: MIT
+license-url: "https://github.com/derekhone/executionproof/blob/main/LICENSE"
 repository-code: "https://github.com/derekhone/executionproof"
 url: "https://executionproof.io"
 keywords:
