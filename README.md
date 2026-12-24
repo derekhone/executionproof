@@ -1,5 +1,8 @@
 # ExecutionProof™
 
+> **Reuse terms · December 24, 2026**
+> New RF-owned material after the [previous revision](https://github.com/derekhone/executionproof/tree/0c6146ba75f5b0d01a0d76f82b662655bca2ae0c) is reserved for reading and citation unless separately licensed or permitted by law. Earlier licenses remain in force for the material they cover. See [LICENSE](LICENSE).
+
 **Reference vs. Production**
 
 This repository publishes research/reference material or public integration interfaces; its specific scope is below. It does not ship RF's private production backend. Experimental behavior, fixture policies, local/test keys and published results apply only to the identified implementation and stated conditions. Do not use public test keys as production trust roots or treat fixture conformance as proof of production security. This notice does not change existing licenses, results, preregistrations or preserved failures.
@@ -12,7 +15,6 @@ This repository supplies public interface documentation, examples and architectu
 > [PRODUCTION-STATUS.md](PRODUCTION-STATUS.md).
 
 [![CI](https://github.com/derekhone/executionproof/actions/workflows/ci.yml/badge.svg)](https://github.com/derekhone/executionproof/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![RF-100](https://img.shields.io/badge/Standard-RF--100%20v1.0-blue.svg)](https://github.com/derekhone/rf-100)
 [![Website](https://img.shields.io/badge/site-executionproof.io-black.svg)](https://executionproof.io)
 
@@ -206,7 +208,7 @@ have been granted; these are pending applications.
 
 ## License
 
-Released under the [MIT License](LICENSE). © 2026 Remnant Fieldworks Inc.
+The previously published API reference and examples retain their MIT terms. The [license notice](LICENSE) distinguishes earlier releases from new RF-owned material.
 
 ---
 
